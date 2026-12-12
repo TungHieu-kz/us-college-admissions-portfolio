@@ -1,0 +1,40 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Raw and processed data
+data/*
+cleaned/*
+!data/.gitkeep
+!cleaned/.gitkeep
+*.csv
+*.xlsx
+*.xls
+*.zip
+*.db
+*.sqlite
+*.sqlite3
+
+# Logs and checkpoints
+*.log
+logs/
+checkpoints/
+*_checkpoint*
+*_checkpoint.*
+
+# Generated reports
+reports/*
+!reports/.gitkeep
+
+# IDE and OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
